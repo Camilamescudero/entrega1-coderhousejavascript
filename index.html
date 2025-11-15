@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <title>Simulador de Cambio - Entregable 1</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <main>
+    <h1>Simulador de Cambio de Moneda</h1>
+    <p>
+      Este simulador permite convertir montos entre varias monedas usando tasas definidas en
+      un array dentro del archivo JavaScript. La interacción se realiza mediante la Consola JS
+      y los cuadros de diálogo <code>prompt</code>, <code>confirm</code> y <code>alert</code>.
+      Ejecuta la función <code>iniciarSimulador()</code> desde la consola para comenzar.
+    </p>
+
+    <p>
+      Instrucciones rápidas:<br>
+      1. Abre la Consola del navegador (F12 o Ctrl+Shift+I).<br>
+      2. Asegúrate que el archivo <code>js/simulador.js</code> esté cargado.<br>
+      3. Ejecuta <code>iniciarSimulador()</code> en la consola para iniciar la interacción.
+    </p>
+
+    <button id="btnIniciar">Iniciar simulador (usa diálogos)</button>
+  </main>
+
+  <script src="js/simulador.js"></script>
+  <script>
+    // Vínculo al botón para facilitar el inicio sin usar la consola
+    document.getElementById('btnIniciar').addEventListener('click', function() {
+      iniciarSimulador();
+    });
+  </script>
+</body>
+</html>
